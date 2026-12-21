@@ -1,0 +1,24 @@
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/nsl_main --acts Sigmoid,Tanh,ReLU,LeakyReLU --seeds 0-9 --save-model
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/nsl_main --acts ELU,GELU,Swish --seeds 0-9 --save-model
+python code/ids_exp.py --dataset unsw --data data/unsw --out runs/unsw_main --acts Sigmoid,Tanh,ReLU,LeakyReLU --seeds 0-4 --save-model
+python code/ids_exp.py --dataset unsw --data data/unsw --out runs/unsw_main --acts ELU,GELU,Swish --seeds 0-4 --save-model
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/nsl_init_he --acts Sigmoid,Tanh --init he --seeds 0-4 --no-checks --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/nsl_init_lecun --acts ReLU,LeakyReLU,ELU,GELU,Swish --init lecun --seeds 0-4 --no-checks --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/nsl_deep --acts Sigmoid,Tanh,ReLU,LeakyReLU --hidden 256,128,64 --seeds 0-4 --no-checks --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/nsl_deep --acts ELU,GELU,Swish --hidden 256,128,64 --seeds 0-4 --no-checks --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/nsl_val_lr0.0003 --acts Sigmoid,Tanh,ReLU,LeakyReLU --seeds 0-4 --valsplit --lr 0.0003 --epochs 50 --patience 5 --no-checks --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/nsl_val_lr0.0003 --acts ELU,GELU,Swish --seeds 0-4 --valsplit --lr 0.0003 --epochs 50 --patience 5 --no-checks --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/nsl_val_lr0.001 --acts Sigmoid,Tanh,ReLU,LeakyReLU --seeds 0-4 --valsplit --lr 0.001 --epochs 50 --patience 5 --no-checks --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/nsl_val_lr0.001 --acts ELU,GELU,Swish --seeds 0-4 --valsplit --lr 0.001 --epochs 50 --patience 5 --no-checks --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/nsl_val_lr0.003 --acts Sigmoid,Tanh,ReLU,LeakyReLU --seeds 0-4 --valsplit --lr 0.003 --epochs 50 --patience 5 --no-checks --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/nsl_val_lr0.003 --acts ELU,GELU,Swish --seeds 0-4 --valsplit --lr 0.003 --epochs 50 --patience 5 --no-checks --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/abl_log_minmax_0.001 --acts ReLU,LeakyReLU --seeds 0-4 --lr 0.001 --scaling minmax  --no-attack --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/abl_log_minmax_0.01 --acts ReLU,LeakyReLU --seeds 0-4 --lr 0.01 --scaling minmax  --no-attack --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/abl_log_zscore_0.001 --acts ReLU,LeakyReLU --seeds 0-4 --lr 0.001 --scaling zscore  --no-attack --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/abl_log_zscore_0.01 --acts ReLU,LeakyReLU --seeds 0-4 --lr 0.01 --scaling zscore  --no-attack --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/abl_nolog_minmax_0.001 --acts ReLU,LeakyReLU --seeds 0-4 --lr 0.001 --scaling minmax --no-log --no-attack --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/abl_nolog_minmax_0.01 --acts ReLU,LeakyReLU --seeds 0-4 --lr 0.01 --scaling minmax --no-log --no-attack --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/abl_nolog_zscore_0.001 --acts ReLU,LeakyReLU --seeds 0-4 --lr 0.001 --scaling zscore --no-log --no-attack --no-timing
+python code/ids_exp.py --dataset nsl --data data/nsl --out runs/abl_nolog_zscore_0.01 --acts ReLU,LeakyReLU --seeds 0-4 --lr 0.01 --scaling zscore --no-log --no-attack --no-timing
+python code/rf_baseline.py --dataset nsl --data data/nsl --out runs/rf_nsl
+python code/rf_baseline.py --dataset unsw --data data/unsw --out runs/rf_unsw

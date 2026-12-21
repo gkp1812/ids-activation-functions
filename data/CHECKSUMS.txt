@@ -1,0 +1,4 @@
+1b86d2f957b33082081bba410fe129b475efebcc13c9014c3f447c8271aadf95  data/nsl/KDDTrain+.txt
+fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84  data/nsl/KDDTest+.txt
+0ebd9eb06d53ae223fbe7948737985e851e00e9c20140508d653de4b1655fdd6  data/unsw/UNSW_NB15_training-set.csv
+7ec02e7e44d72bd265716b33fda0c7f2188b658e3a4ae1aa2c4b306134cd818c  data/unsw/UNSW_NB15_testing-set.csv

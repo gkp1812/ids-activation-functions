@@ -1,0 +1,63 @@
+{
+ "config": {
+  "dataset": "nsl",
+  "data": "data/nsl",
+  "out": "runs/abl_nolog_zscore_0.01",
+  "acts": "ReLU,LeakyReLU",
+  "seeds": "0-4",
+  "epochs": 20,
+  "lr": 0.01,
+  "batch": 256,
+  "hidden": [
+   128,
+   64
+  ],
+  "init": "default",
+  "log": false,
+  "scaling": "zscore",
+  "valsplit": false,
+  "patience": 0,
+  "attack": false,
+  "checks": true,
+  "timing": false,
+  "save_model": false
+ },
+ "data": {
+  "n_train": 125973,
+  "n_test": 22544,
+  "n_features": 122,
+  "n_numeric": 38,
+  "n_binary": 6,
+  "n_mutable": 32,
+  "unseen_categories": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "train_counts": [
+   67343,
+   45927,
+   11656,
+   995,
+   52
+  ],
+  "test_counts": [
+   9711,
+   7458,
+   2421,
+   2754,
+   200
+  ],
+  "n_unseen_test": 3750
+ },
+ "env": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "os": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "pandas": "3.0.5",
+  "threads": "1",
+  "dtype": "float32"
+ }
+}

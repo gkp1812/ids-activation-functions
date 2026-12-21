@@ -1,0 +1,40 @@
+{
+ "setup": "float64, central difference h=1e-6, tolerance 1e-5 relative",
+ "results": {
+  "Sigmoid": {
+   "max_rel_err": 4.504939908604937e-07,
+   "n_checked": 12,
+   "passed": true
+  },
+  "Tanh": {
+   "max_rel_err": 7.242082113486567e-08,
+   "n_checked": 12,
+   "passed": true
+  },
+  "ReLU": {
+   "max_rel_err": 2.3840647376205887e-08,
+   "n_checked": 12,
+   "passed": true
+  },
+  "LeakyReLU": {
+   "max_rel_err": 3.478007984555179e-07,
+   "n_checked": 12,
+   "passed": true
+  },
+  "ELU": {
+   "max_rel_err": 1.0255583241657575e-08,
+   "n_checked": 12,
+   "passed": true
+  },
+  "GELU": {
+   "max_rel_err": 2.282696062527549e-08,
+   "n_checked": 12,
+   "passed": true
+  },
+  "Swish": {
+   "max_rel_err": 1.9212689273691725e-07,
+   "n_checked": 12,
+   "passed": true
+  }
+ }
+}
